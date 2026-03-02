@@ -1,0 +1,14 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "decent-notes-desktop",
+  "outputfilename": "decent-notes-desktop",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm exec vite build",
+  "frontend:dev:watcher": "pnpm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Victor Medeiros",
+    "email": "victoramedeiros@gmail.com"
+  },
+  "icon": "frontend/build/icon.png"
+}
